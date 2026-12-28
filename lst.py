@@ -36,8 +36,21 @@
 # print(numbers[2:])
 # print(numbers[:])
 
-numbers = [10, 20, 30, 40, 50, 60]
+# numbers = [10, 20, 30, 40, 50, 60]
 
-print(numbers[::2])
-print(numbers[1::2])
-print(numbers[::-1])
+# print(numbers[::2])
+# print(numbers[1::2])
+# print(numbers[::-1
+# nums = [3, 1, 4, 1, 5, 9, 2] 
+# nums.sort()            
+# print(nums)
+# print(nums.sort(reverse=True))   
+# matrix = [[r*c for c in range(3)] for r in range(3)]  
+# print(matrix)
+import copy 
+grid = [[1, 2], [3, 4]] 
+shallow = grid.copy()
+shallow[0][0] = 99 
+print(grid)
+deep = copy.deepcopy(grid)
+print(deep)
